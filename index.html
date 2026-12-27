@@ -17,10 +17,10 @@
   <script data-cfasync="false" src="https://accountut.com/1/0f8e4673d0a868541705243b9be1a34f"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marsam: make images on your own Mac</title>
-<meta name="description" content="A free Mac app that makes and edits images from a description. After one download it works without the internet.">
-<meta property="og:title" content="Marsam: make images on your own Mac">
-<meta property="og:description" content="A free Mac app that makes and edits images from a description. After one download it works without the internet.">
+<title>Marsam: pictures, sound, video and chat on your own Mac</title>
+<meta name="description" content="A free Mac app that makes pictures, speech, music and video, and chats with you. After you download a model it works without the internet.">
+<meta property="og:title" content="Marsam: pictures, sound, video and chat on your own Mac">
+<meta property="og:description" content="A free Mac app that makes pictures, speech, music and video, and chats with you. After you download a model it works without the internet.">
 <meta property="og:image" content="https://abdulraheem81.github.io/marsam-app/share.png">
 <meta property="og:url" content="https://abdulraheem81.github.io/marsam-app/">
 <meta name="twitter:card" content="summary_large_image">
@@ -62,11 +62,14 @@ ol{padding-left:1.3em}ol li{padding:0 0 14px .4em}ol li::marker{font-weight:600;
 table{width:100%;border-collapse:collapse}
 th,td{text-align:left;vertical-align:top;padding:12px 20px 12px 0;border-top:1px solid #12312c2e}
 th{font-weight:600;white-space:nowrap}td:nth-child(2){white-space:nowrap}
+h3{font-size:20px;line-height:1.3;font-weight:600;margin:0 0 8px}
+.wide+h3{margin-top:44px}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:36px 72px}
 .after{margin-top:20px;max-width:68ch}
 .last{background:var(--floor);color:var(--lime);margin-top:96px;padding:40px 0 48px;font-size:15.5px}
 .last .in{display:flex;flex-wrap:wrap;gap:10px 32px;align-items:baseline}
 .last p{flex:1 1 420px;max-width:68ch}
-@media (max-width:820px){.hero{grid-template-columns:1fr;padding-top:36px}.hero .name{order:-1;text-align:left;line-height:1.35}.two{grid-template-columns:1fr;gap:72px}.gallery{grid-template-columns:1fr}.gallery img{height:auto;max-height:420px}section{padding-top:68px}tr{display:block;border-top:1px solid #12312c2e;padding:12px 0}th,td{display:inline;border:0;padding:0 10px 0 0}td:last-child{display:block}}
+@media (max-width:820px){.hero{grid-template-columns:1fr;padding-top:36px}.hero .name{order:-1;text-align:left;line-height:1.35}.two{grid-template-columns:1fr;gap:72px}.more{grid-template-columns:1fr;gap:28px}.gallery{grid-template-columns:1fr}.gallery img{height:auto;max-height:420px}section{padding-top:68px}tr{display:block;border-top:1px solid #12312c2e;padding:12px 0}th,td{display:inline;border:0;padding:0 10px 0 0}td:last-child{display:block}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -76,16 +79,16 @@ th{font-weight:600;white-space:nowrap}td:nth-child(2){white-space:nowrap}
     <nav><img src="icon.svg" alt=""><span>Marsam</span><a href="#open">How to open it</a></nav>
     <div class="hero">
       <div>
-        <h1>An image studio that lives on your Mac</h1>
-        <p>Describe a picture and Marsam makes it. Hand it a photo and it changes what you ask. Your words and images stay on your Mac.</p>
+        <h1>A creative studio that lives on your Mac</h1>
+        <p>Describe a picture and Marsam makes it. It also speaks, composes, films, chats and helps with your code. Your words and files stay on your Mac.</p>
         <div class="get">
           <a class="button" href="https://github.com/abdulraheem81/marsam-app/releases/latest/download/Marsam.dmg">Download for Mac</a>
-          <small>Free, 425 MB. Needs Apple silicon (M1 or newer) and macOS 14 or newer. <a href="#open">How to open it the first time</a></small>
+          <small>Free, 554 MB. Needs Apple silicon (M1 or newer) and macOS 14 or newer. <a href="#open">How to open it the first time</a></small>
         </div>
       </div>
       <p class="name" lang="ar" dir="rtl">مرسم</p>
     </div>
-    <figure class="shot"><img src="app.jpg" width="2200" height="1250" alt="The Marsam window: the description and settings on the left, the finished picture in the middle, earlier pictures on the right"></figure>
+    <figure class="shot"><img src="app.jpg" width="2200" height="1250" alt="The Marsam window: the description and settings on the left, the finished picture hanging in the middle, earlier pictures on the right"></figure>
   </div>
 </header>
 <main class="in">
@@ -100,14 +103,17 @@ th{font-weight:600;white-space:nowrap}td:nth-child(2){white-space:nowrap}
   </section>
   <section class="two">
     <div>
-      <h2>What you can do</h2>
+      <h2>Make pictures</h2>
       <ul class="does">
         <li><b>Make</b> pictures from a description.</li>
         <li><b>Change</b> a photo by saying what should be different.</li>
         <li><b>Combine</b> several reference images into a new one.</li>
         <li><b>Repaint</b> only the area you brush over.</li>
         <li><b>Add styles</b> with LoRAs, small add-ons for a model.</li>
+        <li><b>Watch</b> the picture appear while it is made, then zoom in on it.</li>
+        <li><b>Compare</b> an edited picture with the original.</li>
         <li><b>Enlarge</b> a finished picture 2 or 4 times.</li>
+        <li><b>Fine tune</b> steps, guidance, seed and shift, if you like control.</li>
       </ul>
       <p class="after">Which of these work depends on the model you choose. Marsam shows only what it can do.</p>
     </div>
@@ -121,18 +127,37 @@ th{font-weight:600;white-space:nowrap}td:nth-child(2){white-space:nowrap}
       </ol>
     </div>
   </section>
+  <section id="more">
+    <h2>More than pictures</h2>
+    <div class="more">
+      <div><h3>Chat</h3><p>Ask questions in Arabic, English and other languages, and show it pictures. Write an idea in Arabic and it becomes a full English prompt. Draw a picture inside the conversation.</p></div>
+      <div><h3>Code</h3><p>Choose a project folder and say what to do. The model reads and edits the files there. You see each change before it is made, every command needs your yes, and you can undo file changes.</p></div>
+      <div><h3>Sound</h3><p>Hear your text spoken, in Arabic too. Make music and sound effects from a description. Turn a recording or a video into text and subtitles.</p></div>
+      <div><h3>Video</h3><p>Make a short video from a description or from a picture. This part is slow and still rough: on a 14 GB test Mac, 0.7 seconds of video took 13 minutes.</p></div>
+    </div>
+    <p class="after">Some speech models can copy a voice. Copy only your own, or one whose owner agreed. Small chat models make mistakes, so check what they tell you and what they change.</p>
+  </section>
   <section>
     <h2>Choose a model</h2>
+    <h3>Pictures</h3>
     <div class="wide"><table>
       <tr><th scope="row">FLUX.2 klein 4B</th><td>4.6 GB</td><td>The best start. Fast, and it also edits images and combines references.</td></tr>
       <tr><th scope="row">Z-Image Turbo</th><td>5.9 GB</td><td>Realistic photos in few steps.</td></tr>
       <tr><th scope="row">MOSS Image SFT</th><td>7.5 GB</td><td>Pictures from a description only. Slower.</td></tr>
     </table></div>
-    <p class="after">Marsam also runs FLUX.1, FLUX 3 Image klein, Krea 2 and Qwen Image. Models come from Hugging Face, and each has its own license, which you see before you download it. Some do not allow commercial use.</p>
+    <h3>Chat, sound and video</h3>
+    <div class="wide"><table>
+      <tr><th scope="row">Qwen3.5 4B</th><td>3.1 GB</td><td>Chat in many languages. It sees pictures and works on files.</td></tr>
+      <tr><th scope="row">VoxCPM2</th><td>2.3 GB</td><td>Speech in 30 languages, Arabic included.</td></tr>
+      <tr><th scope="row">Stable Audio 3 small</th><td>3.5 GB</td><td>Music, or sound effects. Each is its own download.</td></tr>
+      <tr><th scope="row">Whisper large v3 turbo</th><td>1.6 GB</td><td>Writes down speech in 99 languages.</td></tr>
+      <tr><th scope="row">Wan 2.2 5B</th><td>18 GB</td><td>Short videos. Needs a Mac with 16 GB of memory or more.</td></tr>
+    </table></div>
+    <p class="after">Marsam also runs FLUX.1, FLUX 3 Image klein, Krea 2 and Qwen Image, and other MLX models for chat and sound. Models come from Hugging Face, and each has its own license, which you see before you download it. Some do not allow commercial use.</p>
   </section>
 </main>
 <footer class="last"><div class="in">
-  <p><span lang="ar">مرسم</span> (marsam) is Arabic for an art studio. The app is free to use. It is built on mflux, Apple's MLX and other open source software.</p>
+  <p><span lang="ar">مرسم</span> (marsam) is Arabic for an art studio. The app is free to use. It is built on mflux, mlx-lm, mlx-vlm, mlx-audio, mlx-gen, Apple's MLX and other open source software.</p>
   <a href="https://github.com/abdulraheem81/marsam-app/issues">Report a problem</a>
   <a href="https://github.com/abdulraheem81/marsam-app/releases">All versions</a>
 </div></footer>
