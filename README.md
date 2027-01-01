@@ -73,6 +73,17 @@ You need a Mac with Apple silicon (M1 or newer) and macOS 14 or newer.
 Marsam also runs FLUX.1, FLUX 3 Image klein, Krea 2 and Qwen Image, and other MLX models for chat and sound from Hugging Face.
 Each model has its own license, which you see before you download it. Some do not allow commercial use.
 
+## GGUF models
+
+**Coming in version 1.7.** The current download, 1.5.1, does not have this yet.
+
+- **Chat and pictures.** GGUF chat models, and GGUF versions of FLUX.1, FLUX.2 klein, Z-Image, MOSS Image and Qwen Image. Marsam marks the version that suits your Mac.
+- **Less memory.** Models are read straight from their file, so macOS can take that memory back. A picture model loads each part only while it works, and is gone from memory when the picture is done.
+- **Files you already have.** Add a GGUF file without copying it. Models from LM Studio are listed by themselves.
+- **Speed helpers.** DFlash, EAGLE-3 and MTP files can make a chat model answer faster. Marsam pairs each one with its model.
+
+On an M1 MacBook Pro with 16 GB, FLUX.2 klein 4B as a GGUF file made a 512 × 512 picture in 45 seconds. Repainting a masked area still needs an MLX model. This part runs on [llama.cpp](https://github.com/ggml-org/llama.cpp) and [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp).
+
 ## Questions
 
 **How much memory do I need?**
@@ -100,6 +111,7 @@ Some speech models can. Copy only your own voice, or one whose owner agreed.
 - **المحادثة والبرمجة:** تحدث بالعربية أو الإنجليزية، ودع النموذج يعمل على مجلد تختاره بعد موافقتك على التعديلات.
 - **الصوت:** حوّل النص العربي إلى كلام، والتسجيلات إلى نص، واصنع الموسيقى والمؤثرات.
 - **الفيديو:** ميزة تجريبية، ما زالت بطيئة ونتائجها أولية.
+- **قريبًا في الإصدار 1.7:** تشغيل نماذج GGUF للمحادثة والصور مع استهلاك أقل للذاكرة.
 
 يحتاج إلى ماك بمعالج Apple silicon (M1 أو أحدث) ونظام macOS 14 أو أحدث.
 
